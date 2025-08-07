@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">EcommerceApp</string>
+    <string name="login_email_hint">Email</string>
+    <string name="login_password_hint">Contraseña</string>
+    <string name="login_button">Iniciar sesión</string>
+    <string name="register_button">¿No tienes cuenta? Regístrate</string>
+    <string name="login_invalid_email">Por favor ingresa un correo electrónico válido</string>
+    <string name="login_empty_password">Por favor ingresa la contraseña</string>
+    <string name="login_welcome">Bienvenido</string>
+    <string name="login_wrong_credentials">Credenciales incorrectas</string>
+    <string name="login_locked">Cuenta bloqueada temporalmente. Inténtalo en 5 minutos.</string>
+    <string name="login_too_many_attempts">Demasiados intentos. Inténtalo en 5 minutos.</string>
+
+</resources>

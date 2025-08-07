@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="#FAFAFA"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <!-- Banner superior reutilizable -->
+    <include
+        android:id="@+id/banner_top"
+        layout="@layout/banner_top" />
+
+    <TextView
+        android:id="@+id/tv_checkout_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Resumen de compra"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#222"
+        android:gravity="center"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Lista de productos del pedido -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_checkout_products"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:padding="8dp"/>
+
+    <!-- Footer fijo con total y botón de confirmar compra -->
+    <LinearLayout
+        android:id="@+id/checkout_footer"
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:orientation="horizontal"
+        android:background="#FFFFFF"
+        android:elevation="8dp"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tv_checkout_total"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Total: €0.00"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#E65100" />
+
+        <Button
+            android:id="@+id/btn_confirm_checkout"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="Confirmar compra"
+            android:textAllCaps="false"
+            android:textColor="#FFF"
+            android:backgroundTint="#E65100"
+            android:textStyle="bold"
+            android:elevation="2dp"
+            android:layout_marginStart="12dp"/>
+    </LinearLayout>
+
+    <!-- Bottom Navigation Bar SIEMPRE al final -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:menu="@menu/bottom_nav_menu" />
+</LinearLayout>

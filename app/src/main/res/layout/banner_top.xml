@@ -1,0 +1,53 @@
+<!-- banner_top.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:background="#FFF8E1"
+    android:layout_width="match_parent"
+    android:layout_height="56dp"
+    android:gravity="center_vertical"
+    android:paddingStart="8dp"
+    android:paddingEnd="8dp"
+    android:elevation="4dp">
+
+    <!-- Logo mejorado -->
+    <ImageView
+        android:id="@+id/iv_banner_logo"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:src="@drawable/ic_launcher"
+        android:contentDescription="Logo"
+        android:layout_marginEnd="12dp"
+        android:scaleType="centerCrop" />
+
+    <!-- Mensaje promocional centrado -->
+    <TextView
+        android:id="@+id/tv_banner_message"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:text="¡Haz un pedido superior a 50€ y el envío es gratis!"
+        android:textColor="#E65100"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:gravity="center"/>
+
+    <!-- Icono teléfono -->
+    <ImageView
+        android:id="@+id/iv_banner_phone"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@drawable/ic_phone"
+        android:contentDescription="Teléfono"
+        android:padding="4dp"
+        android:layout_marginStart="8dp"/>
+
+    <!-- Icono correo -->
+    <ImageView
+        android:id="@+id/iv_banner_email"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@drawable/ic_email"
+        android:contentDescription="Correo"
+        android:padding="4dp"
+        android:layout_marginStart="4dp"/>
+</LinearLayout>
